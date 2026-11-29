@@ -17,6 +17,7 @@
   "name": "Suhaan Gopal",
   "jobTitle": "Researcher, Machine Learning & Mathematics",
   "affiliation": { "@type": "CollegeOrUniversity", "name": "McMurry University" },
+  "sameAs": ["https://scholar.google.com/citations?user=ho7f5kYAAAAJ"],
   "knowsAbout": ["Machine Learning", "Mathematics", "Conformal Prediction", "Graph Anomaly Detection", "Large Language Models"],
   "subjectOf": [
     {
@@ -123,6 +124,32 @@
     color: var(--ink);
     font-weight: 600;
   }
+  .profiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+  }
+  .profiles a {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #fff;
+    background: var(--accent);
+    text-decoration: none;
+    padding: 7px 16px;
+    border-radius: 999px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .profiles a:hover, .profiles a:focus-visible {
+    opacity: 0.88;
+    transform: translateY(-1px);
+  }
+  @media (prefers-color-scheme: dark) {
+    .profiles a { color: #121318; }
+  }
   h2 {
     font-family: var(--serif);
     font-weight: 600;
@@ -228,6 +255,9 @@
     <p class="eyebrow">Researcher</p>
     <h1>Suhaan Gopal<span class="field">Machine Learning &amp; Mathematics</span></h1>
     <p class="affiliation">Affiliation: <strong>McMurry University</strong></p>
+    <ul class="profiles">
+      <li><a href="https://scholar.google.com/citations?user=ho7f5kYAAAAJ" rel="me">Google Scholar</a></li>
+    </ul>
   </header>
 
   <section aria-labelledby="pubs-heading">
